@@ -1,7 +1,7 @@
 {
- "titre": "Semaine du 30 novembre au 4 décembre 2026",
- "debut": "2026-11-30",
- "fin": "2026-12-04",
+ "titre": "Semaine du 7 au 11 décembre 2026",
+ "debut": "2026-12-07",
+ "fin": "2026-12-11",
  "note": "Le menu peut varier selon les disponibilités des matières.",
  "textures": [
   [
@@ -38,191 +38,191 @@
  "jours": [
   {
    "nom": "Lundi",
-   "date": "Lundi 30 novembre 2026",
+   "date": "Lundi 7 décembre 2026",
+   "veggie": false,
+   "intro": [
+    "Mixé de haricots verts",
+    "Mixé de poires"
+   ],
+   "petit": [
+    "Purée fine haricots verts",
+    "Mixé de veau",
+    "Purée poires vanille"
+   ],
+   "moyen": [
+    "Purée fine haricots verts",
+    "Mouliné de veau",
+    "Purée poires vanille"
+   ],
+   "grand": [
+    "Haricots verts à l'ail",
+    "Sauté de veau aux olives",
+    "Boulgour",
+    "Comté",
+    "Purée poires vanille"
+   ],
+   "geant": [
+    "Chou-rouge vinaigrette",
+    "Haricots verts à l'ail",
+    "Sauté de veau aux olives",
+    "Boulgour",
+    "Comté",
+    "Purée poires vanille"
+   ],
+   "gouter": [
+    "Purée de fruit",
+    "Biscuit",
+    "Yaourt"
+   ]
+  },
+  {
+   "nom": "Mardi",
+   "date": "Mardi 8 décembre 2026",
    "veggie": true,
+   "intro": [
+    "Mixé de rutabagas",
+    "Mixé de pommes"
+   ],
+   "petit": [
+    "Purée fine de rutabagas",
+    "Crème de lentilles corail",
+    "Purée pommes"
+   ],
+   "moyen": [
+    "Purée fine de rutabagas",
+    "Crème de lentilles corail",
+    "Purée pommes"
+   ],
+   "grand": [
+    "Radis roses à croquer",
+    "Dhal de lentilles corail aux petits légumes",
+    "Blé tendre",
+    "Petits suisses",
+    "Fruits de saison"
+   ],
+   "geant": [
+    "Radis roses à croquer",
+    "Dhal de lentilles corail aux petits légumes",
+    "Blé tendre",
+    "Petits suisses",
+    "Fruits de saison"
+   ],
+   "gouter": [
+    "Fruit de saison ou purée de fruit",
+    "Gâteau maison",
+    "Fromage frais"
+   ]
+  },
+  {
+   "nom": "Mercredi",
+   "date": "Mercredi 9 décembre 2026",
+   "veggie": false,
+   "intro": [
+    "Mixé d'épinards",
+    "Mixé de pommes"
+   ],
+   "petit": [
+    "Purée fine d'épinards",
+    "Mixé d'œufs durs",
+    "Purée pomme fruits rouges"
+   ],
+   "moyen": [
+    "Purée fine d'épinards",
+    "Mouliné d'œufs durs",
+    "Purée pomme fruits rouges"
+   ],
+   "grand": [
+    "Œufs durs à la florentine",
+    "Trio de céréales",
+    "Bûche de chèvre",
+    "Purée pomme fruits rouges"
+   ],
+   "geant": [
+    "Macédoine de légumes",
+    "Œufs durs à la florentine",
+    "Trio de céréales",
+    "Bûche de chèvre",
+    "Purée pomme fruits rouges"
+   ],
+   "gouter": [
+    "Fruit de saison ou purée de fruit",
+    "Pain complet et confiture",
+    "Lait entier"
+   ]
+  },
+  {
+   "nom": "Jeudi",
+   "date": "Jeudi 10 décembre 2026",
+   "veggie": false,
    "intro": [
     "Mixé de carottes",
     "Mixé de bananes"
    ],
    "petit": [
     "Purée fine de carottes",
-    "Crème de haricots rouges",
-    "Purée bananes fruits rouges"
+    "Mixé de bœuf",
+    "Purée bananes coco"
    ],
    "moyen": [
     "Purée fine de carottes",
-    "Crème de haricots rouges",
-    "Purée bananes fruits rouges"
+    "Mouliné de bœuf",
+    "Purée bananes coco"
    ],
    "grand": [
-    "Chili sin carne aux petits légumes",
-    "Riz rond de Camargue",
-    "Camembert",
-    "Purée bananes fruits rouges"
-   ],
-   "geant": [
-    "Coleslaw",
-    "Chili sin carne aux petits légumes",
-    "Riz rond de Camargue",
-    "Camembert",
-    "Purée bananes fruits rouges"
-   ],
-   "gouter": [
-    "Purée de fruit",
-    "Galette de riz",
-    "Vache qui rit"
-   ]
-  },
-  {
-   "nom": "Mardi",
-   "date": "Mardi 1er décembre 2026",
-   "veggie": false,
-   "intro": [
-    "Mixé de brocolis",
-    "Mixé d'ananas"
-   ],
-   "petit": [
-    "Purée fine de brocolis",
-    "Mixé d'œufs durs",
-    "Purée pom'ananas"
-   ],
-   "moyen": [
-    "Purée fine de brocolis",
-    "Mouliné d'œufs durs",
-    "Purée pom'ananas"
-   ],
-   "grand": [
-    "Betteraves & maïs",
-    "Gratin de brocolis et pommes de terre",
-    "Œufs brouillés au chèvre (laitage inclus dans le plat)",
+    "Sauté de bœuf aux carottes",
+    "Pennes complètes",
+    "Brie",
     "Fruits de saison"
    ],
    "geant": [
-    "Betteraves & maïs",
-    "Gratin de brocolis et pommes de terre",
-    "Œufs brouillés au chèvre (laitage inclus dans le plat)",
+    "Betteraves balsamique",
+    "Sauté de bœuf aux carottes",
+    "Pennes complètes",
+    "Brie",
     "Fruits de saison"
    ],
    "gouter": [
     "Fruit de saison ou purée de fruit",
     "Gâteau maison",
-    "Yaourt"
-   ]
-  },
-  {
-   "nom": "Mercredi",
-   "date": "Mercredi 2 décembre 2026",
-   "veggie": false,
-   "intro": [
-    "Mixé de petits pois",
-    "Mixé de pommes"
-   ],
-   "petit": [
-    "Purée fine de petits pois",
-    "Mixé de poulet",
-    "Purée pommes cannelle"
-   ],
-   "moyen": [
-    "Purée fine de petits pois",
-    "Mouliné de poulet",
-    "Purée pommes cannelle"
-   ],
-   "grand": [
-    "Sauté de poulet à la crème",
-    "Petits pois à l'étuvée",
-    "Quinoa & millet",
-    "Petit suisse",
-    "Purée pommes cannelle"
-   ],
-   "geant": [
-    "Céleri rémoulade",
-    "Sauté de poulet à la crème",
-    "Petits pois à l'étuvée",
-    "Quinoa & millet",
-    "Petit suisse",
-    "Purée pommes cannelle"
-   ],
-   "gouter": [
-    "Fruit de saison ou purée de fruit",
-    "Pain & confiture",
     "Lait entier"
    ]
   },
   {
-   "nom": "Jeudi",
-   "date": "Jeudi 3 décembre 2026",
-   "veggie": false,
-   "intro": [
-    "Mixé de panais",
-    "Mixé de poires"
-   ],
-   "petit": [
-    "Purée fine de panais",
-    "Mixé de poisson",
-    "Purée pom'poires"
-   ],
-   "moyen": [
-    "Purée fine de panais",
-    "Mouliné de poisson",
-    "Purée pom'poires"
-   ],
-   "grand": [
-    "Panais rôtis au miel",
-    "Filet de poisson & crème de légumes",
-    "Semoule de blé",
-    "Emmental",
-    "Fruits de saison"
-   ],
-   "geant": [
-    "Duo d'agrumes",
-    "Panais rôtis au miel",
-    "Filet de poisson & crème de légumes",
-    "Semoule de blé",
-    "Emmental",
-    "Fruits de saison"
-   ],
-   "gouter": [
-    "Fruit de saison ou purée de fruit",
-    "Gâteau maison",
-    "Yaourt"
-   ]
-  },
-  {
    "nom": "Vendredi",
-   "date": "Vendredi 4 décembre 2026",
+   "date": "Vendredi 11 décembre 2026",
    "veggie": false,
    "intro": [
-    "Mixé de choux-fleurs",
+    "Mixé de poireaux",
     "Mixé de pommes"
    ],
    "petit": [
-    "Purée fine de choux-fleurs",
-    "Mixé de bœuf",
-    "Purée pom'bananes"
+    "Purée fine de poireaux",
+    "Mixé de poisson",
+    "Purée pom'raisins"
    ],
    "moyen": [
-    "Purée fine de choux-fleurs",
-    "Mouliné de bœuf",
-    "Purée pom'bananes"
+    "Purée fine de poireaux",
+    "Mouliné de poisson",
+    "Purée pom'raisins"
    ],
    "grand": [
-    "Carottes à l'orientale",
-    "Bolognaise aux petits légumes",
-    "Coquillettes",
-    "Fromage blanc",
+    "Carottes râpées et maïs",
+    "Brandade de poisson et pommes de terre",
+    "Fondue de poireaux",
+    "Yaourt",
     "Fruits de saison"
    ],
    "geant": [
-    "Carottes à l'orientale",
-    "Bolognaise aux petits légumes",
-    "Coquillettes",
-    "Fromage blanc",
+    "Carottes râpées et maïs",
+    "Brandade de poisson et pommes de terre",
+    "Fondue de poireaux",
+    "Yaourt",
     "Fruits de saison"
    ],
    "gouter": [
     "Fruit de saison ou purée de fruit",
-    "Pain complet",
-    "Kiri"
+    "Pain",
+    "Vache qui rit"
    ]
   }
  ]
